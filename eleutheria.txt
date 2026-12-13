@@ -1,0 +1,8 @@
+eleutheria/
+├── index.html
+├── package.json
+├── vite.config.js
+└── src/
+    ├── index.css
+    ├── main.jsx
+    └── App.jsx
